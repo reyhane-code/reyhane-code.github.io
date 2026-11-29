@@ -1036,11 +1036,6 @@ export default function HomePage() {
                     Original Persian Document
                   </button>
                 </div>
-                <div className="text-[11px] font-mono text-zinc-600 hidden sm:block">
-                  {transcriptTab === "en"
-                    ? "Evaluative Record (Canada / NZ / US Standards)"
-                    : "Authentic Official University Record"}
-                </div>
               </div>
             )}
 
