@@ -94,12 +94,11 @@ export default function BioDinoEdgePaperPage() {
           {/* Action Links */}
           <div className="flex flex-wrap items-center gap-3 pt-4">
             <a
-              href="/biodino_edge_paper.pdf"
-              target="_blank"
+              href="mailto:reyhane.code@gmail.com?subject=BioDINO-Edge%20Manuscript%20Request&body=Dear%20Reyhane,%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20the%20BioDINO-Edge%20working%20manuscript...%0A%0ABest%20regards,"
               className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-md bg-black text-white font-mono text-xs uppercase tracking-wider font-semibold hover:bg-zinc-800 shadow-xs transition-colors"
             >
-              <IconDownload className="w-4 h-4" />
-              <span>Download Manuscript (PDF, 4.4 MB)</span>
+              <IconMail className="w-4 h-4" />
+              <span>Request Manuscript Draft</span>
             </a>
 
             <Link

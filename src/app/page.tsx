@@ -148,12 +148,12 @@ export default function HomePage() {
                   </a>
 
                   <a
-                    href="/biodino_edge_paper.pdf"
-                    target="_blank"
+                    href="mailto:reyhane.code@gmail.com?subject=BioDINO-Edge%20Manuscript%20Request&body=Dear%20Reyhane,%0A%0AI%20am%20interested%20in%20reviewing%20the%20working%20manuscript%20draft%20of%20BioDINO-Edge...%0A%0ABest%20regards,"
                     className="flex items-center justify-center space-x-2 px-3 py-2.5 rounded bg-white text-zinc-900 font-medium text-xs hover:bg-zinc-100 border border-zinc-300 hover:border-zinc-950 transition-colors text-center"
+                    title="Request full working draft via email"
                   >
-                    <IconPaper className="w-3.5 h-3.5 text-zinc-600 shrink-0" />
-                    <span className="truncate">Lead Paper (PDF)</span>
+                    <IconMail className="w-3.5 h-3.5 text-zinc-600 shrink-0" />
+                    <span className="truncate">Request Draft</span>
                   </a>
 
                   <Link

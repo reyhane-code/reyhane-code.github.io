@@ -134,15 +134,14 @@ export default function Navbar() {
               <IconDownload className="w-3.5 h-3.5" />
               <span>Download CV (PDF)</span>
             </a>
-            <a
-              href="/biodino_edge_paper.pdf"
-              target="_blank"
+            <Link
+              href="/research/biodino-edge/"
               className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded bg-white text-zinc-900 border border-zinc-300 hover:border-zinc-950 hover:bg-zinc-50 text-xs font-medium tracking-wide transition-colors"
-              title="Download BioDINO-Edge Research Paper (PDF)"
+              title="Explore BioDINO-Edge Research Paper Showcase"
             >
               <IconPaper className="w-3.5 h-3.5 text-zinc-600" />
-              <span>Paper (PDF)</span>
-            </a>
+              <span>Research Showcase</span>
+            </Link>
           </div>
 
           {/* Mobile Hamburger Button */}
@@ -310,14 +309,14 @@ export default function Navbar() {
               <IconDownload className="w-4 h-4" />
               <span>Download Academic CV (PDF)</span>
             </a>
-            <a
-              href="/biodino_edge_paper.pdf"
-              target="_blank"
+            <Link
+              href="/research/biodino-edge/"
+              onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center space-x-2 px-4 py-2 rounded bg-white text-zinc-900 border border-zinc-300 font-medium text-xs transition-colors"
             >
               <IconPaper className="w-4 h-4 text-zinc-600" />
-              <span>Download Paper (PDF, 4.4 MB)</span>
-            </a>
+              <span>Explore Research Showcase</span>
+            </Link>
             <div className="pt-1 flex items-center justify-between text-xs text-zinc-500 px-1 font-mono">
               <a href="mailto:reyhane.code@gmail.com" className="flex items-center space-x-1.5 hover:text-zinc-900 transition-colors">
                 <IconMail className="w-4 h-4 text-zinc-700" />
