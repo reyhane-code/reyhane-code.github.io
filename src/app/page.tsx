@@ -905,7 +905,7 @@ export default function HomePage() {
                 <li>• <strong className="text-zinc-900">Tailwind CSS</strong>, Responsive UI/UX &amp; CI/CD</li>
                 <li>• <strong className="text-zinc-900">Node.js</strong>, NestJS &amp; RESTful APIs</li>
                 <li>• <strong className="text-zinc-900">PostgreSQL</strong> (Relational Modeling) &amp; Redis</li>
-                <li>• <strong className="text-zinc-900">LaTeX</strong> (IEEEtran, Scientific Typesetting) &amp; Git</li>
+                <li>• <strong className="text-zinc-900">LaTeX</strong> &amp; Git</li>
               </ul>
             </div>
           </div>

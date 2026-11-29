@@ -139,7 +139,7 @@
 * **Artificial Intelligence & Computer Vision:** PyTorch, TorchVision, Timm, OpenCLIP, Vision Transformers (ViT), Foundation Models, Few-Shot Learning, Fisher Linear Discriminant Analysis, Uncertainty Calibration, Scikit-Learn, NumPy, SciPy.
 * **Edge ML Deployment:** ONNX, ONNX Runtime Mobile, Dynamic INT8 Quantization, Edge Latency & PSS Memory Profiling, Hardware Benchmarking (ARM Cortex SoCs).
 * **Web & Full-Stack Development:** Next.js 16 (App Router, Static Export), React 19, TypeScript, JavaScript (ES6+), Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, Redis, RESTful APIs, Responsive UI/UX.
-* **Tooling, Systems & Writing:** Git, GitHub Actions (CI/CD), Linux / Bash, LaTeX (Elsevier elsarticle, IEEEtran), BibTeX, Vite, npm/pnpm.
+* **Tooling, Systems & Writing:** Git, GitHub Actions (CI/CD), Linux / Bash, LaTeX, BibTeX, Vite, npm/pnpm.
 
 ---
 
