@@ -209,27 +209,27 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* 4 Core Pillars at a Glance — Minimalist Metric Matrix */}
+              {/* 4 Core Pillars at a Glance — Scholastic & Research Standing */}
               <div className="grid grid-cols-2 sm:grid-cols-4 border border-zinc-200 divide-x divide-y sm:divide-y-0 divide-zinc-200 bg-white max-w-2xl shadow-xs mt-4">
                 <div className="p-3.5">
                   <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">Cumulative GPA</div>
                   <div className="text-xl font-bold text-zinc-950 font-mono mt-0.5">19.16 <span className="text-xs font-normal text-zinc-500">/ 20</span></div>
-                  <div className="text-[11px] text-zinc-600 mt-0.5">Rank 1 • Dean&apos;s List</div>
+                  <div className="text-[11px] text-zinc-600 mt-0.5">Rank 1 • Top 5% Distinction</div>
                 </div>
                 <div className="p-3.5">
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">Peak Accuracy</div>
-                  <div className="text-xl font-bold text-zinc-950 font-mono mt-0.5">98.72%</div>
-                  <div className="text-[11px] text-zinc-600 mt-0.5">BioDINO-Edge (PV-11)</div>
+                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">University Honor</div>
+                  <div className="text-xl font-bold text-zinc-950 font-mono mt-0.5">Presidential</div>
+                  <div className="text-[11px] text-zinc-600 mt-0.5">Commendation Letter</div>
                 </div>
                 <div className="p-3.5">
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-[#E30613]">In-The-Wild Gain</div>
-                  <div className="text-xl font-bold text-[#E30613] font-mono mt-0.5">+13.00%</div>
-                  <div className="text-[11px] text-zinc-600 mt-0.5">Over 2026 SOTA (PlantDoc)</div>
+                  <div className="text-[10px] font-mono uppercase tracking-wider text-[#0F5073]">Lead Research</div>
+                  <div className="text-xl font-bold text-[#0F5073] font-mono mt-0.5">First Author</div>
+                  <div className="text-[11px] text-zinc-600 mt-0.5">Vision Models &amp; Edge AI</div>
                 </div>
                 <div className="p-3.5">
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">Edge CPU Latency</div>
-                  <div className="text-xl font-bold text-zinc-950 font-mono mt-0.5">&lt; 22 ms</div>
-                  <div className="text-[11px] text-zinc-600 mt-0.5">22 MB INT8 Model</div>
+                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">Academic Service</div>
+                  <div className="text-xl font-bold text-zinc-950 font-mono mt-0.5">Teaching Asst.</div>
+                  <div className="text-[11px] text-zinc-600 mt-0.5">Graphics &amp; Game Dev</div>
                 </div>
               </div>
             </div>
