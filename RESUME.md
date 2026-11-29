@@ -146,7 +146,7 @@
 ## 8. Languages & Standardized Testing
 
 * **English:** Professional Working & Academic Proficiency.
-  * **TOEFL iBT:** In Preparation (Examination date to be finalized).
+  * **IELTS Academic:** In Preparation (Examination date to be finalized).
 * **Persian (Farsi):** Native Proficiency.
 * **Official Verification Credentials:** Academic transcripts, Faculty Teaching Assistantship verification, and Presidential Commendation Letter are officially translated and available upon request.
 

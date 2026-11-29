@@ -965,7 +965,7 @@ export default function HomePage() {
             <div className="p-4 space-y-1">
               <span className="font-bold text-zinc-950 font-mono text-[11px] block uppercase">Languages &amp; Testing</span>
               <p className="text-zinc-600 leading-relaxed text-[11px]">
-                <strong>English:</strong> Professional Academic Proficiency (TOEFL iBT in preparation).<br />
+                <strong>English:</strong> Professional Academic Proficiency (IELTS Academic in preparation).<br />
                 <strong>Persian (Farsi):</strong> Native Proficiency.
               </p>
             </div>
