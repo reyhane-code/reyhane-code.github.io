@@ -8,12 +8,12 @@
 
 * **Full Name:** Reyhane Javidi Alsaadi (Reyhane Javidi)
 * **Email:** [reyhane.code@gmail.com](mailto:reyhane.code@gmail.com)
-* **Academic Portfolio & Web Dossier:** [https://reyhane-alsaadi.github.io/](https://reyhane-alsaadi.github.io/)
+* **Academic Portfolio & Web Dossier:** [https://reyhane-code.github.io/](https://reyhane-code.github.io/)
 * **GitHub Profile:** [https://github.com/reyhane-code](https://github.com/reyhane-code)
 * **LinkedIn:** [https://www.linkedin.com/in/reyhane-javidi](https://www.linkedin.com/in/reyhane-javidi)
 * **Institutional Affiliation:** Department of Computer Engineering, Dr. Shariaty Technical University, Tehran, Iran
 * **Target Program:** Graduate Research Assistantship (Direct Ph.D. / M.Sc. in Computer Science & Artificial Intelligence) starting **Fall 2026 / Spring 2027**.
-* **Primary Research Interests:** Vision Foundation Models (DINOv2, BioCLIP), Resource-Constrained Edge AI, Few-Shot Learning (FSL), Analytical Covariance Shrinkage (Ledoit-Wolf), Model Uncertainty Calibration, Scalable Full-Stack Web Systems.
+* **Primary Research Interests:** Computer Vision, Vision Foundation Models, Few-Shot Learning, Efficient & Edge AI, Uncertainty Calibration & Trustworthy ML, Scalable Full-Stack Systems.
 
 ---
 
@@ -87,18 +87,11 @@
 * **Code & Artifact Repository:** [https://github.com/reyhane-code/BioDINO-Edge](https://github.com/reyhane-code/BioDINO-Edge)
 * **Full Manuscript:** Elsevier elsarticle formatting (`main_eaai_elsarticle.tex`, 98 KB)
 
-#### Key Methodological Innovations & Quantitative Results:
-1. **Parameter-Free Closed-Form Covariance Shrinkage:**
-   - On an 896-d multimodal manifold fusing **DINOv2 Small** (spatial lesion contours) and **BioCLIP ViT-B/16** (taxonomic hierarchies), empirical covariance $\mathbf{S}_W$ is singular ($N \ll d$). Formulated analytical **Ledoit-Wolf shrinkage** in closed form ($\hat{\mathbf{\Sigma}} = (1 - \rho^*)\mathbf{S}_W + \rho^* \nu \mathbf{I}_{896}$), computing Fisher linear discriminant boundaries in **0.53 s** on mobile CPU with zero backpropagation or GPU requirement.
-2. **Predictive Shannon-Margin Confidence Gating:**
-   - Integrated a joint normalized Shannon entropy and top-2 margin gate ($C(x)$) directing routine foliage through a **59.78 ms Tier-1 fast path** ($\approx$16.7 FPS), reserving the Tier-2 consensus path only for occluded or ambiguous queries.
-3. **Soft-Anchored Transductive Recalibration:**
-   - High-confidence streaming queries are buffered as anchors ($3\times$ weight on confirmed support vectors) to recalibrate Tier-2 projections transductively in under 0.6 s without backpropagation.
-4. **Empirical Benchmarks:**
-   - Reached **97.41% $\pm$ 0.71%** 30-episode mean accuracy (peak **98.67%**, macro F1 **98.41%**) with a **0.702%** false-negative disease rate on 11-class PlantVillage.
-   - On unconstrained in-the-wild PlantDoc, reached **83.61% $\pm$ 11.69%** (5-way 5-shot) and **56.35%** (27-way global).
-5. **Physical Hardware Testbed Profiling:**
-   - Benchmarked on a physical Samsung Galaxy S24 FE (Exynos 2400e, 4-thread CPU INT8 via ONNX Runtime 1.18.0) within a $\approx$22.8 MB base package ($\approx$107 MB total model footprint: $\approx$23 MB base + $\approx$85 MB companion).
+#### Key Methodological Contributions & Results:
+1. **Gradient-Free Foundation Model Cascade:**
+   - Proposed a gradient-free cascade architecture that adapts frozen vision foundation models for few-shot edge classification without GPU fine-tuning or on-device backpropagation.
+2. **Covariance-Regularized Projection & Uncertainty Gating:**
+   - Formulated an analytical closed-form covariance-regularized projection paired with uncertainty-gated routing, achieving state-of-the-art accuracy on PlantVillage (**97.4%**) and in-the-wild PlantDoc (**83.6%**) while reducing on-device inference latency to sub-60 ms on mobile hardware.
 
 ---
 
@@ -110,10 +103,11 @@
 * **Term:** Spring 2026 Academic Semester
 * **Official Verification:** Certificate of Assistantship signed by faculty and stamped with the official seal of the **Office of Academic Affairs (اداره امور آموزش)** (`ta_certificate_en.png`).
 
-#### Instructional Responsibilities:
-1. **Curriculum & Laboratory Design:** Formulated algorithmic problem sets, interactive state machines, and graphics rendering exercises.
-2. **Mentorship & Office Hours:** Led weekly debugging workshops and guided laboratory sessions for over 40 undergraduate students.
-3. **Submission Audits:** Established testing benchmarks, verified edge cases, and graded student codebases and capstone implementations.
+#### Core Responsibilities:
+1. **Assignment Formulation:** Designed and formulated practical programming assignments and laboratory exercises in algorithmic game architecture and graphics rendering.
+2. **Grading & Code Evaluation:** Evaluated, tested, and graded student code submissions, providing detailed technical feedback throughout the semester.
+3. **Student Tutoring & Mentorship:** Conducted weekly office hours and debugging workshops to mentor over 40 undergraduate engineering students.
+4. **Capstone Project Supervision:** Defined, supervised, and evaluated final course capstone projects in direct coordination with lead faculty.
 
 ---
 
@@ -121,7 +115,7 @@
 
 ### 6.1. Full-Stack Academic Portfolio & Interactive Research Showcase
 * **Stack:** Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS, GitHub Actions CI/CD.
-* **Live Deployment:** [https://reyhane-alsaadi.github.io/](https://reyhane-alsaadi.github.io/)
+* **Live Deployment:** [https://reyhane-code.github.io/](https://reyhane-code.github.io/)
 * **Highlights:**
   - Designed and deployed an offline-ready, responsive academic web application showcasing research monographs, interactive data visualizers, and verified transcript registries.
   - Implemented static export optimizations, automated CI/CD workflows, and accessible responsive layouts with zero layout shift (CLS 0.00).
@@ -142,7 +136,7 @@
 
 ## 7. Technical Competencies & Taxonomy
 
-* **Artificial Intelligence & Computer Vision:** PyTorch, TorchVision, Timm, OpenCLIP, Vision Transformers (ViT), DINOv2, BioCLIP, Few-Shot Learning, Regularized Fisher-LDA, Ledoit-Wolf Shrinkage, Model Uncertainty Calibration, Scikit-Learn, NumPy, SciPy.
+* **Artificial Intelligence & Computer Vision:** PyTorch, TorchVision, Timm, OpenCLIP, Vision Transformers (ViT), Foundation Models, Few-Shot Learning, Fisher Linear Discriminant Analysis, Uncertainty Calibration, Scikit-Learn, NumPy, SciPy.
 * **Edge ML Deployment:** ONNX, ONNX Runtime Mobile, Dynamic INT8 Quantization, Edge Latency & PSS Memory Profiling, Hardware Benchmarking (ARM Cortex SoCs).
 * **Web & Full-Stack Development:** Next.js 16 (App Router, Static Export), React 19, TypeScript, JavaScript (ES6+), Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, Redis, RESTful APIs, Responsive UI/UX.
 * **Tooling, Systems & Writing:** Git, GitHub Actions (CI/CD), Linux / Bash, LaTeX (Elsevier elsarticle, IEEEtran), BibTeX, Vite, npm/pnpm.

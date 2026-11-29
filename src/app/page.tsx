@@ -131,7 +131,7 @@ export default function HomePage() {
               </div>
 
               <p className="text-zinc-700 text-base leading-relaxed max-w-2xl">
-                Undergraduate researcher working at the intersection of <strong className="text-zinc-950 font-semibold">Vision Foundation Models (DINOv2, BioCLIP)</strong>, <strong className="text-zinc-950 font-semibold">Resource-Constrained Edge AI</strong>, and <strong className="text-zinc-950 font-semibold">Full-Stack Web Systems</strong>. Lead author of the BioDINO-Edge research framework, university Teaching Assistant, and recipient of the official university Presidential Letter of Commendation.
+                Undergraduate researcher working at the intersection of <strong className="text-zinc-950 font-semibold">Vision Foundation Models</strong>, <strong className="text-zinc-950 font-semibold">Resource-Constrained Edge AI</strong>, and <strong className="text-zinc-950 font-semibold">Full-Stack Web Systems</strong>. Lead author of the BioDINO-Edge research framework, university Teaching Assistant, and recipient of the official university Presidential Letter of Commendation.
               </p>
 
               {/* Action Buttons — Categorized 3x2 Grid */}
@@ -688,7 +688,7 @@ export default function HomePage() {
                   Supervised by Prof. Toktam Zoghi • Department of Computer Engineering
                 </p>
                 <p className="text-xs text-zinc-600 leading-relaxed">
-                  Conducted weekly problem-solving labs and code reviews for 40+ engineering students on state machines, interactive graphics rendering, and physics simulations, supported by an official verification letter stamped by the Office of Academic Affairs.
+                  Designed practical course assignments, graded student code submissions with technical feedback, held weekly Q&amp;A and debugging office hours for 40+ students, and defined and evaluated final course capstone projects under Prof. Toktam Zoghi.
                 </p>
               </div>
 
@@ -876,8 +876,8 @@ export default function HomePage() {
               <ul className="space-y-1.5 text-xs text-zinc-600">
                 <li>• <strong className="text-zinc-900">PyTorch</strong>, TorchVision, Timm, OpenCLIP</li>
                 <li>• <strong className="text-zinc-900">Vision Transformers (ViT)</strong>, DINOv2, BioCLIP</li>
-                <li>• <strong className="text-zinc-900">Few-Shot Learning</strong> &amp; Regularized Fisher-LDA</li>
-                <li>• Analytical Covariance Shrinkage (<strong className="text-zinc-900">Ledoit-Wolf</strong>)</li>
+                <li>• <strong className="text-zinc-900">Few-Shot Learning</strong> &amp; Linear Discriminant Analysis</li>
+                <li>• Model Uncertainty Calibration &amp; Conformal Guarantees</li>
                 <li>• Self-Attention Rollout &amp; Model Calibration</li>
                 <li>• Scikit-Learn, <strong className="text-zinc-900">NumPy</strong>, SciPy</li>
               </ul>
