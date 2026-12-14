@@ -46,8 +46,8 @@ export default function Navbar() {
       handleScroll();
       return () => window.removeEventListener("scroll", handleScroll);
     } 
-    // Active state for BioDINO-Edge Research Paper Page
-    else if (pathname?.includes("/research/biodino-edge")) {
+    // Active state for Edge Vision Research Page
+    else if (pathname?.includes("/research/edge-vision")) {
       setActiveSection("paper");
     } 
     // Active state for Android Projects Page
@@ -134,15 +134,14 @@ export default function Navbar() {
               <IconDownload className="w-3.5 h-3.5" />
               <span>Download CV (PDF)</span>
             </a>
-            <a
-              href="/biodino_edge_paper.pdf"
-              target="_blank"
+            <Link
+              href="/research/edge-vision/"
               className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded bg-white text-zinc-900 border border-zinc-300 hover:border-zinc-950 hover:bg-zinc-50 text-xs font-medium tracking-wide transition-colors"
-              title="Download BioDINO-Edge Research Paper (PDF)"
+              title="Explore Research Overview"
             >
               <IconPaper className="w-3.5 h-3.5 text-zinc-600" />
-              <span>Paper (PDF)</span>
-            </a>
+              <span>Research Showcase</span>
+            </Link>
           </div>
 
           {/* Mobile Hamburger Button */}
@@ -184,11 +183,18 @@ export default function Navbar() {
             </Link>
 
             <Link
+              href="/cv"
+              className={getPillClass("cv")}
+            >
+              Academic CV
+            </Link>
+
+            <Link
               href="/#education"
               className={`${getPillClass("education")} flex items-center space-x-1`}
             >
               <IconGraduation className="w-3.5 h-3.5 text-zinc-500" />
-              <span>Education &amp; Distinction (19.0)</span>
+              <span>Education &amp; Distinction (19.16)</span>
             </Link>
 
             <Link
@@ -200,24 +206,24 @@ export default function Navbar() {
             </Link>
 
             <Link
-              href="/research/biodino-edge/"
+              href="/research/edge-vision/"
               className={`${getPillClass("paper")} flex items-center space-x-1.5`}
             >
               <IconPaper className="w-3.5 h-3.5 text-zinc-500" />
-              <span>BioDINO-Edge Paper</span>
+              <span>Research Overview</span>
               <span className="text-[10px] px-1.5 py-0.2 rounded bg-zinc-100 text-zinc-700 border border-zinc-200 font-mono">
-                98.7%
+                Under Review
               </span>
             </Link>
 
             <Link
-              href="/projects/biodino-edge-android/"
+              href="/projects/edge-vision-android/"
               className={`${getPillClass("app")} flex items-center space-x-1.5`}
             >
               <IconApp className="w-3.5 h-3.5 text-zinc-500" />
               <span>Android App</span>
               <span className="text-[10px] px-1.5 py-0.2 rounded bg-zinc-100 text-zinc-700 border border-zinc-200 font-mono">
-                22.7 MB
+                Offline INT8
               </span>
             </Link>
 
@@ -249,11 +255,18 @@ export default function Navbar() {
               Overview &amp; Profile
             </Link>
             <Link
+              href="/cv"
+              onClick={() => setMobileMenuOpen(false)}
+              className={getMobileClass("cv")}
+            >
+              Academic Curriculum Vitae (CV)
+            </Link>
+            <Link
               href="/#education"
               onClick={() => setMobileMenuOpen(false)}
               className={getMobileClass("education")}
             >
-              Education &amp; Distinction (19.0)
+              Education &amp; Distinction (19.16)
             </Link>
             <Link
               href="/#teaching"
@@ -270,23 +283,23 @@ export default function Navbar() {
               Research Interests &amp; Directions
             </Link>
             <Link
-              href="/research/biodino-edge/"
+              href="/research/edge-vision/"
               onClick={() => setMobileMenuOpen(false)}
               className="flex items-center justify-between px-3 py-2 rounded text-zinc-700 hover:bg-zinc-100 transition-colors"
             >
-              <span>BioDINO-Edge Paper</span>
+              <span>Research Overview</span>
               <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-zinc-100 text-zinc-700 border border-zinc-200">
-                98.7% Peak
+                Under Review
               </span>
             </Link>
             <Link
-              href="/projects/biodino-edge-android/"
+              href="/projects/edge-vision-android/"
               onClick={() => setMobileMenuOpen(false)}
               className="flex items-center justify-between px-3 py-2 rounded text-zinc-700 hover:bg-zinc-100 transition-colors"
             >
-              <span>Android App (Open Source)</span>
+              <span>Android Edge App</span>
               <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-zinc-100 text-zinc-700 border border-zinc-200">
-                22.7 MB APK
+                Offline INT8
               </span>
             </Link>
 
@@ -310,14 +323,14 @@ export default function Navbar() {
               <IconDownload className="w-4 h-4" />
               <span>Download Academic CV (PDF)</span>
             </a>
-            <a
-              href="/biodino_edge_paper.pdf"
-              target="_blank"
+            <Link
+              href="/research/edge-vision/"
+              onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center space-x-2 px-4 py-2 rounded bg-white text-zinc-900 border border-zinc-300 font-medium text-xs transition-colors"
             >
               <IconPaper className="w-4 h-4 text-zinc-600" />
-              <span>Download Paper (PDF, 4.4 MB)</span>
-            </a>
+              <span>Explore Research Showcase</span>
+            </Link>
             <div className="pt-1 flex items-center justify-between text-xs text-zinc-500 px-1 font-mono">
               <a href="mailto:reyhane.code@gmail.com" className="flex items-center space-x-1.5 hover:text-zinc-900 transition-colors">
                 <IconMail className="w-4 h-4 text-zinc-700" />
