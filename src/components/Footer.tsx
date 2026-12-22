@@ -1,13 +1,12 @@
 import React from "react";
 import Link from "next/link";
-import { IconMail, IconGithub, IconLinkedin, IconGraduation, IconPaper, IconApp } from "./Icons";
+import { IconMail, IconGithub, IconLinkedin } from "./Icons";
 
 export default function Footer() {
   return (
     <footer className="border-t border-zinc-200/90 bg-[#fafaf9] text-zinc-600 text-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-          {/* Col 1: Bio */}
           <div className="md:col-span-2 space-y-3">
             <div className="flex items-center space-x-2">
               <span className="font-bold text-zinc-950 text-base">Reyhane Javidi Alsaadi</span>
@@ -16,7 +15,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-zinc-600 text-xs leading-relaxed max-w-md">
-              Undergraduate Researcher at Dr. Shariaty Technical University, Tehran (B.Sc. expected Feb 2027), focusing on Vision Foundation Models, Few-Shot Edge AI, and Web Systems. Seeking funded thesis-based M.Sc. or direct-entry Ph.D. positions (Fall 2027 / Spring 2028).
+              Computer Engineering scholar at Dr. Shariaty Technical University, Tehran (B.Sc. expected Feb 2027), interested in Computer Vision, Machine Learning, and Full-Stack Software Systems. Seeking funded thesis-based M.Sc. or direct-entry Ph.D. positions (Fall 2027 / Spring 2028).
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
@@ -49,57 +48,52 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Col 2: Research */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold text-zinc-950 uppercase tracking-wider">Research &amp; Manuscripts</h4>
+            <h4 className="text-xs font-bold text-zinc-950 uppercase tracking-wider">Academic</h4>
             <ul className="space-y-2 text-xs">
-              <li>
-                <Link href="/research/edge-vision/" className="hover:text-zinc-950 text-zinc-600 transition-colors flex items-center space-x-1.5">
-                  <IconPaper className="w-3.5 h-3.5 text-zinc-500" />
-                  <span>Edge Few-Shot Vision Overview</span>
-                </Link>
-              </li>
-              <li>
-                <a href="mailto:reyhane.code@gmail.com?subject=Confidential%20Manuscript%20Request" className="hover:text-zinc-950 text-zinc-600 transition-colors">
-                  Request Confidential Manuscript
-                </a>
-              </li>
               <li>
                 <Link href="/cv" className="hover:text-zinc-950 text-zinc-600 transition-colors">
                   Academic Curriculum Vitae
                 </Link>
               </li>
-            </ul>
-          </div>
-
-          {/* Col 3: Engineering */}
-          <div className="space-y-3">
-            <h4 className="text-xs font-bold text-zinc-950 uppercase tracking-wider">Edge &amp; Mobile Systems</h4>
-            <ul className="space-y-2 text-xs">
               <li>
-                <Link href="/projects/edge-vision-android/" className="hover:text-zinc-950 text-zinc-600 transition-colors flex items-center space-x-1.5">
-                  <IconApp className="w-3.5 h-3.5 text-zinc-500" />
-                  <span>Offline Edge Android Client</span>
+                <Link href="/#education" className="hover:text-zinc-950 text-zinc-600 transition-colors">
+                  Education &amp; Transcripts
                 </Link>
               </li>
               <li>
-                <span className="text-zinc-500">Kotlin &amp; Direct Native ByteBuffers</span>
+                <Link href="/#honors" className="hover:text-zinc-950 text-zinc-600 transition-colors">
+                  Teaching (TA) &amp; Honors
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <h4 className="text-xs font-bold text-zinc-950 uppercase tracking-wider">Engineering</h4>
+            <ul className="space-y-2 text-xs">
+              <li>
+                <Link href="/projects/" className="hover:text-zinc-950 text-zinc-600 transition-colors">
+                  Software Projects
+                </Link>
               </li>
               <li>
-                <span className="text-zinc-500">ONNX Runtime Mobile (ARM64 INT8)</span>
+                <span className="text-zinc-500">Next.js, React &amp; TypeScript</span>
+              </li>
+              <li>
+                <span className="text-zinc-500">Node.js, NestJS &amp; PostgreSQL</span>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-zinc-200 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-zinc-500">
-          <p>© {new Date().getFullYear()} Reyhane Javidi Alsaadi. Academic portfolio & research dossier.</p>
+          <p>© {new Date().getFullYear()} Reyhane Javidi Alsaadi. Academic portfolio &amp; CV.</p>
           <p className="mt-2 sm:mt-0 font-mono text-[11px] text-zinc-500">
-            Double-blind review safe academic portfolio
+            Tehran, Iran
           </p>
         </div>
       </div>
     </footer>
   );
 }
-

@@ -1,6 +1,6 @@
 # Academic Curriculum Vitae
 **Reyhane Javidi Alsaadi (ریحانه جاویدی السعدی)**  
-*B.Sc. Candidate in Computer Software Engineering · Computer Vision & Edge AI*
+*B.Sc. Candidate in Computer Software Engineering · Computer Vision & Software Systems*
 
 ---
 
@@ -12,7 +12,7 @@
 * **GitHub:** [https://github.com/reyhane-code](https://github.com/reyhane-code)
 * **LinkedIn:** [https://www.linkedin.com/in/reyhane-javidi](https://www.linkedin.com/in/reyhane-javidi)
 * **Institutional Affiliation:** Department of Computer Engineering, Dr. Shariaty Technical University, Tehran, Iran
-* **Research Interests:** Computer Vision, Vision Foundation Models, Few-Shot Learning, Resource-Constrained Edge AI, Analytical Covariance Regularization, Uncertainty Calibration, and Applied Software Systems.
+* **Research Interests:** Computer Vision, Machine Learning, Efficient Deep Learning, Distributed Web Systems, and Applied Software Engineering.
 
 ---
 
@@ -32,27 +32,14 @@
 
 ---
 
-## 3. Research Manuscripts
-
-### Backpropagation-Free Few-Shot Visual Classification via Multi-Tier Edge Adaptation
-* **Authors:** **Reyhane Javidi Alsaadi** (First & Corresponding Author), Mohammad Reza Samadzadeh
-* **Status:** Under double-blind peer review (Elsevier EAAI)
-* **Full CV & PDF:** Available upon faculty email request
-* **Public Summary:**
-  - Designed a backpropagation-free two-tier cascade adapting frozen self-supervised visual and vision–language encoders for on-device few-shot classification without GPU fine-tuning.
-  - Formulated closed-form regularized Fisher-LDA heads with analytical covariance shrinkage and entropy–margin uncertainty gating for rapid novel-class enrollment on mobile CPUs.
-  - Deployed via static INT8 ONNX quantization on ARM64 Android; quantitative metrics, benchmark tables, and confidential manuscript PDF are withheld publicly during double-blind review and shared upon faculty request.
-
----
-
-## 4. Honors & Commendations
+## 3. Honors & Commendations
 
 * **Presidential Letter of Commendation (Ref: 5039/202/1615):** Awarded and sealed by the President of Dr. Shariaty Technical Faculty for instructional excellence, faculty pedagogical collaboration, and peer mentorship.
 * **Departmental First-Rank Standing:** Ranked 1st across the Department of Computer Engineering in both A.Sc. and B.Sc. programs, achieving 20.00/20.00 marks in core theoretical CS, AI, and software engineering courses.
 
 ---
 
-## 5. Teaching Experience & Academic Mentorship
+## 4. Teaching Experience & Academic Mentorship
 
 ### Teaching Assistant (TA) — Game Development
 * **Institution:** Department of Computer Engineering, Dr. Shariaty Technical University, Tehran, Iran
@@ -66,37 +53,32 @@
 
 ---
 
-## 6. Selected Engineering & Research Systems
+## 5. Selected Software Engineering Projects
 
-### On-Device Few-Shot Edge Vision Client (Android) — *Kotlin, Compose, ONNX Runtime Mobile, EJML*
-* Built an offline Android client executing static INT8 ONNX vision backbones on ARM64 CPU threads with direct byte buffers, front-end image-quality checks, and on-device Cholesky closed-form enrollment without cloud inference.
-* Partitioned deployment into a lightweight base application and an optional Tier-2 companion module to keep the primary package compact while preserving full cascade fallback.
+### Academic Portfolio & Interactive Web Portal — *Next.js 16, TypeScript, Tailwind CSS, GitHub Actions*
+* Engineered and deployed a static-exported academic web portal ([https://reyhane-code.github.io/](https://reyhane-code.github.io/)) presenting credentials, coursework records, and unofficial English translations of university documents via automated GitHub Actions CI/CD.
 
-### Edge Quantization & Few-Shot Evaluation Pipeline — *Python, PyTorch, OpenCLIP, ONNX Runtime*
-* Implemented a reproducible benchmark and static INT8 calibration pipeline supporting episodic few-shot evaluation, FP32-vs-INT8 parity checks, and hardware latency/memory profiling scripts.
-
-### Academic Portfolio & Interactive Research Portal — *Next.js 16, TypeScript, Tailwind CSS, GitHub Actions*
-* Engineered and deployed a static-exported academic web portal ([https://reyhane-code.github.io/](https://reyhane-code.github.io/)) presenting research summaries, interactive visualizers, and unofficial English translations of university documents via automated GitHub Actions CI/CD.
+### Full-Stack Web Services & Microservices Architecture — *Node.js, NestJS, PostgreSQL, Redis*
+* Designed modular backend microservices applying layered architecture, dependency injection, and RESTful API standards, backed by indexed PostgreSQL schemas and Redis caching/rate-limiting.
 
 ---
 
-## 7. Technical Skills
+## 6. Technical Skills
 
-* **AI & Computer Vision:** PyTorch, TorchVision, Timm, OpenCLIP, Vision Transformers (ViT), Self-Supervised & VLM Encoders, Few-Shot Learning (Fisher-LDA), Covariance Regularization, Uncertainty Calibration, Scikit-Learn, NumPy, SciPy.
-* **Edge ML Deployment:** ONNX, ONNX Runtime Mobile, Static INT8 Quantization (CPUExecutionProvider), Latency & PSS Memory Profiling, ARM64 Mobile Benchmarking.
+* **AI & Data Science:** Python, PyTorch, TorchVision, Scikit-Learn, NumPy, SciPy, Computer Vision, Machine Learning.
 * **Web & Full-Stack Engineering:** Next.js 16 (App Router, Static Export), React 19, TypeScript, JavaScript (ES6+), Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, Redis, REST APIs.
 * **Tools & Scientific Writing:** Git, GitHub Actions (CI/CD), Linux / Bash, LaTeX, BibTeX, Vite, npm/pnpm.
 
 ---
 
-## 8. Languages & Standardized Testing
+## 7. Languages & Standardized Testing
 
 * **English:** Professional working and academic proficiency; **IELTS Academic:** In preparation (exam date to be scheduled).
 * **Persian (Farsi):** Native language.
 
 ---
 
-## 9. Credentials & Academic References
+## 8. Credentials & Academic References
 
 * **Academic Records:** Unofficial English translations and original Persian scans of university transcripts, Presidential Commendation Letter, and Teaching Assistantship Certificate are accessible at [https://reyhane-code.github.io/](https://reyhane-code.github.io/).
-* **Full CV & References:** Complete quantitative CV, confidential working manuscript, and faculty letters of recommendation (including Prof. Toktam Zoghi) are available upon email request.
+* **References:** Faculty letters of recommendation (including Prof. Toktam Zoghi) are available upon email request.

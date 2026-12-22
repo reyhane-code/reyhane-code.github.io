@@ -5,7 +5,6 @@ import Link from "next/link";
 import {
   IconGraduation,
   IconPaper,
-  IconApp,
   IconAward,
   IconDownload,
   IconGithub,
@@ -57,7 +56,7 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen bg-[#fafaf9] text-zinc-900">
-      {/* Schema.org Structured Data (@graph: WebSite, ProfilePage, Person, ImageObject) */}
+      {/* Schema.org Structured Data */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -68,7 +67,7 @@ export default function HomePage() {
                 "@type": "WebSite",
                 "@id": "https://reyhane-code.github.io/#website",
                 url: "https://reyhane-code.github.io/",
-                name: "Reyhane Javidi Alsaadi — Academic Research Portfolio",
+                name: "Reyhane Javidi Alsaadi — Academic Portfolio",
                 inLanguage: "en-US",
                 publisher: { "@id": "https://reyhane-code.github.io/#person" },
               },
@@ -76,7 +75,7 @@ export default function HomePage() {
                 "@type": "ProfilePage",
                 "@id": "https://reyhane-code.github.io/#profilepage",
                 url: "https://reyhane-code.github.io/",
-                name: "Reyhane Javidi Alsaadi | Computer Engineering & Edge AI Researcher",
+                name: "Reyhane Javidi Alsaadi | Computer Engineering & Software Systems",
                 isPartOf: { "@id": "https://reyhane-code.github.io/#website" },
                 mainEntity: { "@id": "https://reyhane-code.github.io/#person" },
                 primaryImageOfPage: {
@@ -97,9 +96,9 @@ export default function HomePage() {
                 },
                 image: { "@id": "https://reyhane-code.github.io/#portrait" },
                 email: "mailto:reyhane.code@gmail.com",
-                jobTitle: "Computer Engineering Scholar & Edge AI Researcher",
+                jobTitle: "Computer Engineering Scholar",
                 description:
-                  "Top 5% Computer Engineering scholar (19.16/20 GPA) researching Vision Foundation Models, Few-Shot Learning, Covariance Regularization, and On-Device Edge AI.",
+                  "Top 5% Computer Engineering scholar (19.16/20 GPA) interested in Computer Vision, Machine Learning, Efficient Deep Learning, and Full-Stack Software Systems.",
                 affiliation: {
                   "@type": "EducationalOrganization",
                   name: "Department of Computer Engineering, Dr. Shariaty Technical University, Tehran",
@@ -118,17 +117,15 @@ export default function HomePage() {
                   "https://www.linkedin.com/in/reyhane-javidi",
                 ],
                 knowsAbout: [
-                  "Vision Foundation Models",
-                  "Few-Shot Learning",
-                  "Edge AI",
-                  "Covariance Regularization",
-                  "Model Uncertainty Calibration",
+                  "Computer Vision",
+                  "Machine Learning",
                   "PyTorch",
-                  "ONNX Runtime Mobile",
-                  "INT8 Model Quantization",
                   "Next.js",
                   "React",
                   "TypeScript",
+                  "NestJS",
+                  "PostgreSQL",
+                  "Redis",
                   "LaTeX",
                 ],
               },
@@ -140,8 +137,7 @@ export default function HomePage() {
                 encodingFormat: "image/webp",
                 width: 750,
                 height: 1000,
-                caption:
-                  "Portrait of Reyhane Javidi Alsaadi, Computer Engineering Scholar and Edge AI Researcher",
+                caption: "Portrait of Reyhane Javidi Alsaadi, Computer Engineering Scholar",
                 representativeOfPage: true,
               },
             ],
@@ -149,11 +145,10 @@ export default function HomePage() {
         }}
       />
 
-      {/* HERO SECTION — MINIMALIST EDITORIAL */}
+      {/* HERO SECTION */}
       <section className="relative overflow-hidden pt-12 pb-16 border-b border-zinc-200/90 bg-[#fafaf9] text-zinc-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-
             {/* Bio Details */}
             <div className="lg:col-span-8 space-y-6">
               <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-zinc-100 border border-zinc-200 text-zinc-800 text-xs font-mono font-medium tracking-wide">
@@ -166,7 +161,7 @@ export default function HomePage() {
                   Reyhane Javidi Alsaadi
                 </h1>
                 <p className="text-lg sm:text-xl text-zinc-700 font-medium tracking-tight">
-                  Computer Engineering Scholar &amp; Edge AI Researcher
+                  Computer Engineering Scholar &amp; Software Systems Developer
                 </p>
                 <p className="text-xs text-zinc-500 font-mono flex items-center space-x-2 pt-0.5">
                   <IconGraduation className="w-4 h-4 text-zinc-600" />
@@ -175,12 +170,11 @@ export default function HomePage() {
               </div>
 
               <p className="text-zinc-700 text-base leading-relaxed max-w-2xl">
-                Computer Engineering scholar working on <strong className="text-zinc-950 font-semibold">Vision Foundation Models</strong>, <strong className="text-zinc-950 font-semibold">Few-Shot Edge AI</strong>, and <strong className="text-zinc-950 font-semibold">Full-Stack Web Systems</strong>. First author of a manuscript under double-blind review, university Teaching Assistant, and recipient of a Presidential Letter of Commendation.
+                Computer Engineering scholar interested in <strong className="text-zinc-950 font-semibold">Computer Vision</strong>, <strong className="text-zinc-950 font-semibold">Machine Learning</strong>, and <strong className="text-zinc-950 font-semibold">Full-Stack Web Systems</strong>. Rank 1 in cohort, university Teaching Assistant, and recipient of a Presidential Letter of Commendation.
               </p>
 
-              {/* Action Buttons — Categorized 3x2 Grid */}
+              {/* Action Buttons */}
               <div className="space-y-2 pt-1 max-w-2xl">
-                {/* Row 1: Academic & Research Outputs */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-2.5">
                   <a
                     href="/Reyhane_Javidi_Alsaadi_CV.pdf"
@@ -191,25 +185,23 @@ export default function HomePage() {
                     <span className="truncate">Download CV (PDF)</span>
                   </a>
 
-                  <a
-                    href="mailto:reyhane.code@gmail.com?subject=Full%20CV%20%26%20Confidential%20Manuscript%20Request&body=Dear%20Reyhane,%0A%0AI%20am%20interested%20in%20reviewing%20your%20full%20quantitative%20CV%20and%20confidential%20working%20manuscript%20draft.%0A%0ABest%20regards,"
+                  <Link
+                    href="/cv"
                     className="flex items-center justify-center space-x-2 px-3 py-2.5 rounded bg-white text-zinc-900 font-medium text-xs hover:bg-zinc-100 border border-zinc-300 hover:border-zinc-950 transition-colors text-center"
-                    title="Request full quantitative CV and submitted manuscript via email"
                   >
-                    <IconMail className="w-3.5 h-3.5 text-zinc-600 shrink-0" />
-                    <span className="truncate">Request Full CV &amp; Manuscript</span>
-                  </a>
+                    <IconPaper className="w-3.5 h-3.5 text-zinc-600 shrink-0" />
+                    <span className="truncate">View Web CV</span>
+                  </Link>
 
                   <Link
-                    href="/projects/edge-vision-android/"
+                    href="/projects/"
                     className="flex items-center justify-center space-x-2 px-3 py-2.5 rounded bg-white text-zinc-900 font-medium text-xs hover:bg-zinc-100 border border-zinc-300 hover:border-zinc-950 transition-colors text-center"
                   >
-                    <IconApp className="w-3.5 h-3.5 text-zinc-600 shrink-0" />
-                    <span className="truncate">Edge AI Showcase</span>
+                    <IconChevronRight className="w-3.5 h-3.5 text-zinc-600 shrink-0" />
+                    <span className="truncate">Software Projects</span>
                   </Link>
                 </div>
 
-                {/* Row 2: Direct Contact & Research Profiles */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-2.5">
                   <button
                     onClick={handleCopyEmail}
@@ -253,22 +245,22 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* 4 Core Pillars at a Glance — Scholastic & Research Standing */}
+              {/* 4 Core Pillars */}
               <div className="grid grid-cols-2 sm:grid-cols-4 border border-zinc-200 divide-x divide-y sm:divide-y-0 divide-zinc-200 bg-white max-w-2xl shadow-xs mt-4">
                 <div className="p-3.5">
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">Cumulative GPA</div>
+                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">B.Sc. GPA</div>
                   <div className="text-xl font-bold text-zinc-950 font-mono mt-0.5">19.16 <span className="text-xs font-normal text-zinc-500">/ 20</span></div>
                   <div className="text-[11px] text-zinc-600 mt-0.5">Rank 1 • Top 5% Distinction</div>
+                </div>
+                <div className="p-3.5">
+                  <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">A.Sc. GPA</div>
+                  <div className="text-xl font-bold text-zinc-950 font-mono mt-0.5">18.96 <span className="text-xs font-normal text-zinc-500">/ 20</span></div>
+                  <div className="text-[11px] text-zinc-600 mt-0.5">Rank 1 • Conferred Feb 2024</div>
                 </div>
                 <div className="p-3.5">
                   <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">University Honor</div>
                   <div className="text-xl font-bold text-zinc-950 font-mono mt-0.5">Presidential</div>
                   <div className="text-[11px] text-zinc-600 mt-0.5">Commendation Letter</div>
-                </div>
-                <div className="p-3.5">
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-[#0F5073]">Lead Research</div>
-                  <div className="text-xl font-bold text-[#0F5073] font-mono mt-0.5">First Author</div>
-                  <div className="text-[11px] text-zinc-600 mt-0.5">Vision Models &amp; Edge AI</div>
                 </div>
                 <div className="p-3.5">
                   <div className="text-[10px] font-mono uppercase tracking-wider text-zinc-500">Academic Service</div>
@@ -286,7 +278,7 @@ export default function HomePage() {
                     <source srcSet="/reyhane-javidi.webp" type="image/webp" />
                     <img
                       src="/reyhane-javidi.jpg"
-                      alt="Reyhane Javidi Alsaadi — Computer Engineering Scholar and Edge AI Researcher"
+                      alt="Reyhane Javidi Alsaadi — Computer Engineering Scholar"
                       title="Reyhane Javidi Alsaadi"
                       width={750}
                       height={1000}
@@ -299,7 +291,7 @@ export default function HomePage() {
                 </div>
                 <div className="p-3 bg-white border-t border-zinc-200 mt-2">
                   <div className="font-bold text-zinc-950 text-sm tracking-tight">Reyhane Javidi Alsaadi</div>
-                  <div className="text-xs text-zinc-500 font-mono mt-0.5">Edge AI &amp; Vision Researcher</div>
+                  <div className="text-xs text-zinc-500 font-mono mt-0.5">Computer Engineering Scholar</div>
                   <div className="mt-2.5 flex items-center justify-between text-[11px] font-mono text-zinc-600 pt-2 border-t border-zinc-100">
                     <span>Tehran, IR</span>
                     <span className="text-zinc-950 font-medium">B.Sc. Exp. Feb 2027</span>
@@ -307,185 +299,74 @@ export default function HomePage() {
                 </div>
               </div>
             </div>
-
           </div>
         </div>
       </section>
 
       {/* MAIN CONTENT CONTAINER */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-16">
-
-        {/* 01. FEATURED RESEARCH MANUSCRIPT (DOUBLE-BLIND SAFE SUMMARY) */}
-        <section id="publications" className="space-y-4">
-          <div className="flex items-center justify-between border-b border-zinc-200 pb-2">
-            <div className="flex items-center space-x-2">
-              <span className="w-2 h-2 bg-[#E30613] rounded-xs" />
-              <h2 className="text-xs font-mono font-bold text-zinc-950 uppercase tracking-wider">
-                01 // Featured Research Manuscript (Under Review at Elsevier EAAI)
-              </h2>
-            </div>
-            <Link
-              href="/research/edge-vision/"
-              className="text-xs text-zinc-900 hover:text-zinc-600 flex items-center space-x-1 font-mono font-semibold"
-            >
-              <span>Research Scope &amp; Manuscript Request</span>
-              <IconChevronRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
-
-          <div className="border border-zinc-200 bg-white p-6 sm:p-8 shadow-xs space-y-5">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="px-2.5 py-0.5 rounded bg-zinc-950 text-white text-xs font-mono font-medium">
-                Lead / First Author
-              </span>
-              <span className="px-2.5 py-0.5 rounded bg-amber-50 text-amber-900 border border-amber-200 text-xs font-mono">
-                Under Review at Elsevier EAAI (Double-Blind)
-              </span>
-              <span className="px-2.5 py-0.5 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 text-xs font-mono">
-                Few-Shot Edge Vision
-              </span>
-            </div>
-
-            <div className="space-y-1.5 border-b border-zinc-200 pb-4">
-              <h3 className="text-xl sm:text-2xl font-bold text-zinc-950 leading-snug tracking-tight">
-                Backpropagation-Free Few-Shot Visual Classification via Multi-Tier Edge Adaptation
-              </h3>
-              <p className="text-sm text-zinc-800 font-medium">
-                <strong className="text-zinc-950 underline decoration-zinc-400">Reyhane Javidi Alsaadi</strong> (First &amp; Corresponding Author) and Mohammad Reza Samadzadeh
-              </p>
-              <p className="text-xs text-zinc-500 font-mono">
-                Department of Computer Engineering, Dr. Shariaty Technical University, Tehran, Iran
-              </p>
-            </div>
-
-            <p className="text-sm text-zinc-700 leading-relaxed">
-              Formulated a backpropagation-free few-shot visual classification framework pairing frozen vision foundation encoders with closed-form covariance regularization and uncertainty-aware multi-tier execution on mobile CPUs. Exact title, target domain details, figures, and benchmark tables are withheld publicly to preserve double-anonymized peer review and are shared privately with prospective advisors upon request.
-            </p>
-
-            {/* Research Problem / Innovation / Scope Grid */}
-            <div className="border border-zinc-200 divide-y md:divide-y-0 md:divide-x divide-zinc-200 grid grid-cols-1 md:grid-cols-3 bg-zinc-50/60 text-xs">
-              <div className="p-3.5 space-y-1">
-                <span className="text-zinc-500 font-mono text-[11px] font-bold block uppercase">• Problem:</span>
-                <p className="text-zinc-700 text-[11px] leading-relaxed">
-                  Limited labeled training samples, complex real-world backgrounds, false-negative safety requirements, and mobile compute constraints.
-                </p>
-              </div>
-              <div className="p-3.5 space-y-1">
-                <span className="text-zinc-950 font-mono text-[11px] font-bold block uppercase">• Method:</span>
-                <p className="text-zinc-700 text-[11px] leading-relaxed">
-                  Closed-form regularized discriminant adaptation with calibrated Tier-1 confidence gating and sequential transductive refinement.
-                </p>
-              </div>
-              <div className="p-3.5 space-y-1">
-                <span className="text-zinc-950 font-mono text-[11px] font-bold block uppercase">• Availability:</span>
-                <p className="text-zinc-700 text-[11px] leading-relaxed">
-                  Confidential manuscript PDF, benchmark audit, and source code shared privately for Ph.D./M.Sc. admissions evaluation.
-                </p>
-              </div>
-            </div>
-
-            {/* Action Links */}
-            <div className="pt-1 flex flex-wrap gap-2.5">
-              <Link
-                href="/research/edge-vision/"
-                className="inline-flex items-center space-x-2 px-4 py-2 rounded bg-zinc-950 text-white font-medium text-xs hover:bg-zinc-800 transition-colors shadow-2xs"
-              >
-                <IconPaper className="w-3.5 h-3.5" />
-                <span>View High-Level Overview</span>
-              </Link>
-              <a
-                href="mailto:reyhane.code@gmail.com?subject=Confidential%20Manuscript%20Request&body=Dear%20Reyhane,%0A%0AI%20would%20like%20to%20request%20a%20confidential%20copy%20of%20your%20submitted%20manuscript%20for%20graduate%20admissions%20review.%0A%0ABest%20regards,"
-                className="inline-flex items-center space-x-2 px-4 py-2 rounded bg-white text-zinc-900 border border-zinc-300 hover:border-zinc-950 font-medium text-xs transition-colors"
-              >
-                <IconMail className="w-3.5 h-3.5 text-zinc-600" />
-                <span>Request Confidential Manuscript</span>
-              </a>
-            </div>
-          </div>
-        </section>
-
-        {/* 02. GRADUATE RESEARCH INTERESTS & OPEN QUESTIONS */}
+        {/* 01. ACADEMIC & RESEARCH INTERESTS */}
         <section id="research-interests" className="space-y-4">
           <div className="flex items-center justify-between border-b border-zinc-200 pb-2">
             <div className="flex items-center space-x-2">
               <span className="w-2 h-2 bg-[#E30613] rounded-xs" />
               <h2 className="text-xs font-mono font-bold text-zinc-950 uppercase tracking-wider">
-                02 // Graduate Research Interests
+                01 // Academic Interests
               </h2>
             </div>
             <span className="text-xs text-zinc-500 font-mono">M.Sc. / Ph.D. Inquiry Areas</span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {/* Interest 1 */}
             <div className="border border-zinc-200 bg-white p-6 shadow-xs space-y-3">
               <div className="flex items-center space-x-2 border-b border-zinc-100 pb-2">
                 <span className="w-2 h-2 rounded-xs bg-zinc-950" />
-                <h3 className="font-bold text-zinc-950 text-sm">Context-Invariant Visual Representations</h3>
+                <h3 className="font-bold text-zinc-950 text-sm">Computer Vision</h3>
               </div>
               <p className="text-xs text-zinc-600 leading-relaxed">
-                Investigating how self-supervised visual patch features separate target object attributes from cluttered backgrounds under domain shift without retraining full backbone weights.
+                Visual representation learning, image recognition under real-world distribution shifts, and practical vision pipelines built with PyTorch.
               </p>
-              <div className="pt-1 flex flex-wrap gap-1.5 font-mono text-[10px] text-zinc-700">
-                <span className="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200">Domain Shift</span>
-                <span className="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200">Foundation Embeddings</span>
-              </div>
             </div>
 
-            {/* Interest 2 */}
             <div className="border border-zinc-200 bg-white p-6 shadow-xs space-y-3">
               <div className="flex items-center space-x-2 border-b border-zinc-100 pb-2">
                 <span className="w-2 h-2 rounded-xs bg-zinc-950" />
-                <h3 className="font-bold text-zinc-950 text-sm">Robust Few-Shot Support Filtering</h3>
+                <h3 className="font-bold text-zinc-950 text-sm">Machine Learning &amp; Efficient AI</h3>
               </div>
               <p className="text-xs text-zinc-600 leading-relaxed">
-                Studying how analytical covariance shrinkage and statistical outlier rejection behave when few-shot support sets contain blurred, occluded, or mislabeled samples.
+                Statistical learning methods, model efficiency, and reliable inference under computational and memory constraints.
               </p>
-              <div className="pt-1 flex flex-wrap gap-1.5 font-mono text-[10px] text-zinc-700">
-                <span className="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200">Covariance Shrinkage</span>
-                <span className="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200">Outlier Rejection</span>
-              </div>
             </div>
 
-            {/* Interest 3 */}
             <div className="border border-zinc-200 bg-white p-6 shadow-xs space-y-3">
               <div className="flex items-center space-x-2 border-b border-zinc-100 pb-2">
                 <span className="w-2 h-2 rounded-xs bg-zinc-950" />
-                <h3 className="font-bold text-zinc-950 text-sm">Resource-Constrained Edge Inference</h3>
+                <h3 className="font-bold text-zinc-950 text-sm">Distributed Web Systems</h3>
               </div>
               <p className="text-xs text-zinc-600 leading-relaxed">
-                Exploring accuracy–latency–memory trade-offs across static quantization and adaptive multi-tier cascades when deploying vision backbones on CPU-only mobile devices.
+                Scalable backend services, relational schema design, caching strategies, and automated CI/CD deployment workflows.
               </p>
-              <div className="pt-1 flex flex-wrap gap-1.5 font-mono text-[10px] text-zinc-700">
-                <span className="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200">INT8 Quantization</span>
-                <span className="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200">Adaptive Cascades</span>
-              </div>
             </div>
 
-            {/* Interest 4 */}
             <div className="border border-zinc-200 bg-white p-6 shadow-xs space-y-3">
               <div className="flex items-center space-x-2 border-b border-zinc-100 pb-2">
                 <span className="w-2 h-2 rounded-xs bg-zinc-950" />
-                <h3 className="font-bold text-zinc-950 text-sm">Uncertainty Calibration &amp; Safe Abstention</h3>
+                <h3 className="font-bold text-zinc-950 text-sm">Applied Software Engineering</h3>
               </div>
               <p className="text-xs text-zinc-600 leading-relaxed">
-                Examining how entropy-based gating and conformal calibration can quantify predictive uncertainty and flag ambiguous cases reliably in cost-sensitive applications.
+                Clean system architecture, reproducible engineering workflows, and responsive user-facing web applications.
               </p>
-              <div className="pt-1 flex flex-wrap gap-1.5 font-mono text-[10px] text-zinc-700">
-                <span className="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200">Conformal Calibration</span>
-                <span className="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200">Uncertainty Gating</span>
-              </div>
             </div>
           </div>
         </section>
 
-        {/* 03. ACADEMIC EDUCATION & OFFICIAL TRANSCRIPTS */}
+        {/* 02. ACADEMIC EDUCATION & OFFICIAL TRANSCRIPTS */}
         <section id="education" className="space-y-6">
           <div className="flex items-center justify-between border-b border-zinc-200 pb-2">
             <div className="flex items-center space-x-2">
               <span className="w-2 h-2 bg-[#E30613] rounded-xs" />
               <h2 className="text-xs font-mono font-bold text-zinc-950 uppercase tracking-wider">
-                03 // Academic Education &amp; Official Transcripts
+                02 // Academic Education &amp; Official Transcripts
               </h2>
             </div>
             <span className="text-xs text-zinc-500 font-mono">B.Sc. &amp; A.Sc. Official Records</span>
@@ -514,7 +395,7 @@ export default function HomePage() {
                     setActiveDocumentModal({
                       title: "B.Sc. Academic Transcript Record",
                       badge: "B.Sc. GPA: 19.16 / 20.00",
-                      details: "Official TVU Academic Record • 55 graded credits completed • Rank 1 cohort distinction.",
+                      details: "Official Academic Record • 55 graded credits completed • Rank 1 cohort distinction.",
                       hasDualVersion: true,
                       englishSrc: "/bsc_transcript_en.png",
                       englishPdf: "/Reyhane_Javidi_BSc_Transcript_English.pdf",
@@ -533,7 +414,6 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Compact Core Coursework Summary */}
             <div className="border border-zinc-200 bg-zinc-50/60 p-4 text-xs text-zinc-700 leading-relaxed">
               <span className="font-bold text-zinc-950 uppercase tracking-wider font-mono text-[11px] block mb-1">
                 Core CS &amp; AI Coursework (19.16 / 20.00 Cumulative GPA • 55 Graded Credits Passed)
@@ -565,7 +445,7 @@ export default function HomePage() {
                     setActiveDocumentModal({
                       title: "Associate Academic Transcript Record",
                       badge: "A.Sc. GPA: 18.96 / 20.00",
-                      details: "Official TVU Academic Record • 70 units completed • Conferred Degree (Feb 2024).",
+                      details: "Official Academic Record • 70 units completed • Conferred Degree (Feb 2024).",
                       hasDualVersion: true,
                       englishSrc: "/asc_transcript_en.png",
                       englishPdf: "/Reyhane_Javidi_Associate_Transcript_English.pdf",
@@ -584,7 +464,6 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Compact Foundational Coursework Summary */}
             <div className="border border-zinc-200 bg-zinc-50/60 p-4 text-xs text-zinc-700 leading-relaxed">
               <span className="font-bold text-zinc-950 uppercase tracking-wider font-mono text-[11px] block mb-1">
                 Foundational CS &amp; Systems Coursework (18.96 / 20.00 Cumulative GPA • 70 Credits Conferred)
@@ -594,20 +473,19 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 04. UNIVERSITY HONORS & ACADEMIC MENTORSHIP */}
+        {/* 03. UNIVERSITY HONORS & ACADEMIC MENTORSHIP */}
         <section id="honors" className="space-y-4">
           <div className="flex items-center justify-between border-b border-zinc-200 pb-2">
             <div className="flex items-center space-x-2">
               <span className="w-2 h-2 bg-[#E30613] rounded-xs" />
               <h2 className="text-xs font-mono font-bold text-zinc-950 uppercase tracking-wider">
-                04 // University Honors &amp; Academic Mentorship
+                03 // University Honors &amp; Academic Mentorship
               </h2>
             </div>
             <span className="text-xs text-zinc-500 font-mono">Formal Verification Records</span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {/* Card 1: Official Presidential Commendation */}
             <div className="border border-zinc-200 bg-white p-6 shadow-xs space-y-4 flex flex-col justify-between">
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between border-b border-zinc-100 pb-2">
@@ -655,7 +533,6 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Card 2: Official Teaching Assistantship */}
             <div className="border border-zinc-200 bg-white p-6 shadow-xs space-y-4 flex flex-col justify-between">
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between border-b border-zinc-100 pb-2">
@@ -705,13 +582,13 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 05. SYSTEMS PROTOTYPING & SOFTWARE ENGINEERING */}
+        {/* 04. SOFTWARE ENGINEERING PROJECTS */}
         <section id="engineering" className="space-y-4">
           <div className="flex items-center justify-between border-b border-zinc-200 pb-2">
             <div className="flex items-center space-x-2">
               <span className="w-2 h-2 bg-[#E30613] rounded-xs" />
               <h2 className="text-xs font-mono font-bold text-zinc-950 uppercase tracking-wider">
-                05 // Systems Prototyping &amp; Software Engineering
+                04 // Software Engineering Projects
               </h2>
             </div>
             <Link
@@ -723,66 +600,6 @@ export default function HomePage() {
             </Link>
           </div>
 
-          {/* Prototype 1: Edge AI */}
-          <div className="border border-zinc-200 bg-white p-6 sm:p-7 shadow-xs space-y-5">
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-zinc-200 pb-4">
-              <div>
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="px-2 py-0.5 rounded bg-zinc-950 text-white text-[10px] font-mono uppercase tracking-wider font-semibold">
-                    Edge AI Engineering
-                  </span>
-                  <span className="px-2 py-0.5 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 text-[10px] font-mono">
-                    Android Kotlin &bull; ARM64 CPU
-                  </span>
-                  <span className="px-2 py-0.5 rounded bg-zinc-100 text-zinc-800 border border-zinc-200 text-[10px] font-mono">
-                    100% Offline INT8 ONNX
-                  </span>
-                </div>
-                <h3 className="text-xl font-bold text-zinc-950 tracking-tight mt-1.5">
-                  Offline Few-Shot Edge Vision — Android Inference Client
-                </h3>
-                <p className="text-xs text-zinc-600 font-mono mt-0.5">
-                  On-Device ONNX Runtime Mobile &bull; Static INT8 Quantization &bull; Zero Cloud Dependence
-                </p>
-              </div>
-
-              <div className="flex items-center space-x-2">
-                <Link
-                  href="/projects/edge-vision-android/"
-                  className="inline-flex items-center space-x-1.5 px-3.5 py-2 rounded bg-zinc-950 text-white font-medium text-xs hover:bg-zinc-800 transition-colors shadow-2xs"
-                >
-                  <IconApp className="w-3.5 h-3.5" />
-                  <span>Android Engineering Overview</span>
-                </Link>
-              </div>
-            </div>
-
-            {/* 3 Core Systems Pillars */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 border border-zinc-200 divide-y sm:divide-y-0 sm:divide-x divide-zinc-200 bg-white text-xs">
-              <div className="p-4 space-y-1.5">
-                <span className="font-bold text-zinc-950 font-mono text-[11px] block uppercase">1. Zero-Backprop Enrollment</span>
-                <p className="text-zinc-600 leading-relaxed text-[11px]">
-                  Registers new classes on device from a few labeled photos via closed-form linear algebra in sub-second solve time.
-                </p>
-              </div>
-
-              <div className="p-4 space-y-1.5">
-                <span className="font-bold text-zinc-950 font-mono text-[11px] block uppercase">2. Two-Stage Confidence Routing</span>
-                <p className="text-zinc-600 leading-relaxed text-[11px]">
-                  Routes confident queries through a lightweight Tier-1 encoder and escalates uncertain or safety-critical cases to a deeper second tier.
-                </p>
-              </div>
-
-              <div className="p-4 space-y-1.5">
-                <span className="font-bold text-zinc-950 font-mono text-[11px] block uppercase">3. Offline Memory &amp; Guards</span>
-                <p className="text-zinc-600 leading-relaxed text-[11px]">
-                  Compact base APK with modular model loading, preallocated direct ByteBuffers, and front-end image-quality screening.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Prototype 2: Full-Stack Web Development & Microservices */}
           <div className="border border-zinc-200 bg-white p-6 sm:p-7 shadow-xs space-y-5">
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-zinc-200 pb-4">
               <div>
@@ -843,61 +660,52 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 06. TECHNICAL COMPETENCIES */}
+        {/* 05. TECHNICAL COMPETENCIES */}
         <section id="skills" className="space-y-4">
           <div className="flex items-center justify-between border-b border-zinc-200 pb-2">
             <div className="flex items-center space-x-2">
               <span className="w-2 h-2 bg-[#E30613] rounded-xs" />
               <h2 className="text-xs font-mono font-bold text-zinc-950 uppercase tracking-wider">
-                06 // Technical &amp; Research Competencies
+                05 // Technical Competencies
               </h2>
             </div>
             <span className="text-xs text-zinc-500 font-mono">Taxonomy of Capabilities</span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 border border-zinc-200 divide-y md:divide-y-0 md:divide-x divide-zinc-200 bg-white shadow-xs">
-            {/* Box 1: Machine Learning & Vision */}
             <div className="p-5 space-y-3">
-              <h3 className="text-xs font-bold text-zinc-950 uppercase tracking-wider font-mono">Artificial Intelligence &amp; Vision</h3>
+              <h3 className="text-xs font-bold text-zinc-950 uppercase tracking-wider font-mono">AI &amp; Data Science</h3>
               <ul className="space-y-1.5 text-xs text-zinc-600">
-                <li>• <strong className="text-zinc-900">PyTorch</strong>, TorchVision, Timm, OpenCLIP</li>
-                <li>• <strong className="text-zinc-900">Vision Transformers (ViT)</strong>, Self-Supervised &amp; VLM Encoders</li>
-                <li>• <strong className="text-zinc-900">Few-Shot Learning</strong> &amp; Linear Discriminant Analysis</li>
-                <li>• Model Uncertainty Calibration &amp; Entropy Gating</li>
-                <li>• Analytical Covariance Regularization &amp; Shrinkage</li>
+                <li>• <strong className="text-zinc-900">Python</strong>, PyTorch, TorchVision</li>
+                <li>• <strong className="text-zinc-900">Computer Vision</strong> &amp; Deep Learning</li>
+                <li>• <strong className="text-zinc-900">Machine Learning</strong> &amp; Statistics</li>
                 <li>• Scikit-Learn, <strong className="text-zinc-900">NumPy</strong>, SciPy</li>
               </ul>
             </div>
 
-            {/* Box 2: Edge AI & Optimization */}
-            <div className="p-5 space-y-3">
-              <h3 className="text-xs font-bold text-zinc-950 uppercase tracking-wider font-mono">Edge AI &amp; Low-Latency Deployment</h3>
-              <ul className="space-y-1.5 text-xs text-zinc-600">
-                <li>• <strong className="text-zinc-900">ONNX Runtime</strong> &amp; ONNX Runtime Mobile</li>
-                <li>• <strong className="text-zinc-900">INT8 Static Quantization</strong> (CPUExecutionProvider)</li>
-                <li>• On-Device Mobile CPU Inference (ARM64)</li>
-                <li>• Direct ByteBuffer Tensor Handling &amp; Profiling</li>
-                <li>• Real-Time Profiling &amp; Edge Hardware Benchmarking</li>
-                <li>• Python (Model Export, Pipeline &amp; Tooling)</li>
-              </ul>
-            </div>
-
-            {/* Box 3: Web & Full-Stack Development */}
             <div className="p-5 space-y-3">
               <h3 className="text-xs font-bold text-zinc-950 uppercase tracking-wider font-mono">Web &amp; Full-Stack Development</h3>
               <ul className="space-y-1.5 text-xs text-zinc-600">
                 <li>• <strong className="text-zinc-900">Next.js 16</strong> (App Router, Static Export) &amp; React 19</li>
                 <li>• <strong className="text-zinc-900">TypeScript</strong> &amp; JavaScript (ES6+)</li>
-                <li>• <strong className="text-zinc-900">Tailwind CSS</strong>, Responsive UI/UX &amp; CI/CD</li>
-                <li>• <strong className="text-zinc-900">Node.js</strong>, NestJS &amp; RESTful APIs</li>
-                <li>• <strong className="text-zinc-900">PostgreSQL</strong> (Relational Modeling) &amp; Redis</li>
-                <li>• <strong className="text-zinc-900">LaTeX</strong> &amp; Git</li>
+                <li>• <strong className="text-zinc-900">Tailwind CSS</strong>, Responsive UI/UX</li>
+                <li>• <strong className="text-zinc-900">Node.js</strong>, NestJS, PostgreSQL &amp; Redis</li>
+              </ul>
+            </div>
+
+            <div className="p-5 space-y-3">
+              <h3 className="text-xs font-bold text-zinc-950 uppercase tracking-wider font-mono">Engineering &amp; Writing Tools</h3>
+              <ul className="space-y-1.5 text-xs text-zinc-600">
+                <li>• <strong className="text-zinc-900">Git</strong> &amp; GitHub Actions (CI/CD)</li>
+                <li>• <strong className="text-zinc-900">Linux / Bash</strong> &amp; CLI Tooling</li>
+                <li>• <strong className="text-zinc-900">LaTeX</strong> &amp; BibTeX</li>
+                <li>• Vite, npm / pnpm</li>
               </ul>
             </div>
           </div>
         </section>
 
-        {/* 07. PROSPECTIVE ADVISORS & GRADUATE OUTREACH */}
+        {/* 06. PROSPECTIVE ADVISORS & GRADUATE OUTREACH */}
         <section id="outreach" className="border border-zinc-200 bg-white p-8 sm:p-10 shadow-xs space-y-6">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-zinc-200 pb-6">
             <div className="space-y-2">
@@ -915,11 +723,11 @@ export default function HomePage() {
 
             <div className="flex flex-col sm:flex-row md:flex-col gap-2.5 min-w-[240px]">
               <a
-                href="mailto:reyhane.code@gmail.com?subject=Prospective%20Graduate%20Research%20Inquiry%20-%20Reyhane%20Javidi%20Alsaadi&body=Dear%20Reyhane,%0A%0AWe%20reviewed%20your%20research%20portfolio%20and%20edge%20vision%20work...%0A%0ABest%20regards,"
+                href="mailto:reyhane.code@gmail.com?subject=Prospective%20Graduate%20Research%20Inquiry%20-%20Reyhane%20Javidi%20Alsaadi&body=Dear%20Reyhane,%0A%0AWe%20reviewed%20your%20academic%20portfolio...%0A%0ABest%20regards,"
                 className="w-full inline-flex items-center justify-center space-x-2 px-5 py-3 rounded bg-zinc-950 text-white font-medium text-xs hover:bg-zinc-800 transition-colors shadow-xs"
               >
                 <IconMail className="w-4 h-4" />
-                <span>Initiate Research Inquiry</span>
+                <span>Initiate Inquiry</span>
               </a>
 
               <a
@@ -937,14 +745,14 @@ export default function HomePage() {
             <div className="p-4 space-y-1">
               <span className="font-bold text-zinc-950 font-mono text-[11px] block uppercase">Virtual Interview Availability</span>
               <p className="text-zinc-600 leading-relaxed text-[11px]">
-                Available for virtual technical and research interviews via Google Meet or Zoom — <strong>flexible across international time zones</strong> (including North America, Europe, East Asia, and Oceania).
+                Available for virtual technical and academic interviews via Google Meet or Zoom — <strong>flexible across international time zones</strong> (including North America, Europe, East Asia, and Oceania).
               </p>
             </div>
 
             <div className="p-4 space-y-1">
               <span className="font-bold text-zinc-950 font-mono text-[11px] block uppercase">Academic Documents &amp; Scans</span>
               <p className="text-zinc-600 leading-relaxed text-[11px]">
-                Unofficial English translations and original Persian university scans (transcripts, commendation letter, TA certificate) are inspectable in Section 03 above; no document has been officially or sworn-translated yet.
+                Unofficial English translations and original Persian university scans (transcripts, commendation letter, TA certificate) are inspectable in Section 02 &amp; 03 above; no document has been officially or sworn-translated yet.
               </p>
             </div>
 
@@ -964,7 +772,6 @@ export default function HomePage() {
             </div>
           </div>
         </section>
-
       </div>
 
       {/* DOCUMENT INSPECTOR MODAL */}
@@ -977,7 +784,6 @@ export default function HomePage() {
             className="relative max-w-4xl w-full max-h-[92vh] flex flex-col bg-white border border-zinc-300 rounded-md overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Modal Header */}
             <div className="flex items-center justify-between px-4 py-3 border-b border-zinc-200 bg-zinc-50">
               <div className="flex items-center space-x-2 overflow-hidden">
                 <span className="w-2 h-2 rounded-full bg-[#E30613] shrink-0" />
@@ -999,7 +805,6 @@ export default function HomePage() {
               </button>
             </div>
 
-            {/* Dual Version Version-Switcher Tabs (English Translation vs. Original Persian Document) */}
             {activeDocumentModal.hasDualVersion && (
               <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2 bg-zinc-100 border-b border-zinc-200">
                 <div className="flex items-center space-x-1.5">
@@ -1025,7 +830,6 @@ export default function HomePage() {
               </div>
             )}
 
-            {/* Modal Image Viewport (Pre-reserved dimensions prevent layout shift / jumping on image load) */}
             <div className="overflow-auto p-4 flex items-center justify-center bg-zinc-100/90 h-[68vh] min-h-[380px] sm:min-h-[520px] max-h-[72vh] relative">
               <img
                 src={
@@ -1047,7 +851,6 @@ export default function HomePage() {
               />
             </div>
 
-            {/* Modal Footer with Active Version Download Button & Disclaimers */}
             <div className="p-4 bg-white border-t border-zinc-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
               <div className="space-y-0.5 text-xs text-zinc-700 max-w-xl">
                 {activeDocumentModal.hasDualVersion ? (
@@ -1065,7 +868,6 @@ export default function HomePage() {
                 )}
               </div>
 
-              {/* Dynamic Download Button (Downloads Currently Selected Version) */}
               <div className="shrink-0">
                 {activeDocumentModal.hasDualVersion ? (
                   <a

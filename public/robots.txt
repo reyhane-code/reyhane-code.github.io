@@ -1,7 +1,5 @@
 # Robots.txt for Reyhane Javidi Alsaadi Academic Portfolio
 # Host: https://reyhane-code.github.io
-# Note: /research/edge-vision/ and /projects/edge-vision-android/ emit <meta name="robots" content="noindex, follow">
-# so crawlers are allowed to read their noindex directive and drop them from search results cleanly.
 
 User-agent: *
 Allow: /

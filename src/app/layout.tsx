@@ -6,20 +6,20 @@ import BackToTop from "@/components/BackToTop";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://reyhane-code.github.io"),
-  title: "Reyhane Javidi Alsaadi | Computer Engineering & Edge AI Researcher",
+  title: "Reyhane Javidi Alsaadi | Computer Engineering & Software Systems",
   description:
-    "Computer Engineering Scholar (Rank 1, 19.16/20 GPA; B.Sc. expected Feb 2027) researching Vision Foundation Models, Few-Shot Learning, and Edge AI. Seeking funded thesis-based M.Sc. or direct Ph.D. positions.",
+    "Computer Engineering Scholar (Rank 1, 19.16/20 GPA; B.Sc. expected Feb 2027) interested in Computer Vision, Machine Learning, and Full-Stack Software Systems. Seeking funded thesis-based M.Sc. or direct Ph.D. positions.",
   alternates: {
     canonical: "https://reyhane-code.github.io/",
   },
   keywords: [
     "Reyhane Javidi Alsaadi",
-    "Few-Shot Learning",
-    "Vision Foundation Models",
-    "Edge AI",
-    "On-Device Inference",
-    "Kotlin Jetpack Compose",
-    "ONNX Runtime Mobile",
+    "Computer Engineering",
+    "Computer Vision",
+    "Machine Learning",
+    "Full-Stack Engineering",
+    "Next.js",
+    "TypeScript",
     "NestJS",
     "PostgreSQL",
     "Redis",
@@ -29,12 +29,12 @@ export const metadata: Metadata = {
   creator: "Reyhane Javidi Alsaadi",
   publisher: "Reyhane Javidi Alsaadi",
   openGraph: {
-    title: "Reyhane Javidi Alsaadi | Computer Engineering & Edge AI Researcher",
+    title: "Reyhane Javidi Alsaadi | Computer Engineering & Software Systems",
     description:
-      "Rank 1 Computer Engineering scholar (19.16/20 GPA; B.Sc. expected Feb 2027) seeking funded M.Sc. / direct Ph.D. research assistantships in Computer Vision & Edge AI.",
+      "Rank 1 Computer Engineering scholar (19.16/20 GPA; B.Sc. expected Feb 2027) seeking funded M.Sc. / direct Ph.D. research assistantships in Computer Vision & Software Systems.",
     url: "https://reyhane-code.github.io/",
     type: "website",
-    siteName: "Reyhane Javidi Alsaadi - Academic Research Portfolio",
+    siteName: "Reyhane Javidi Alsaadi - Academic Portfolio",
     locale: "en_US",
     images: [
       {
@@ -42,26 +42,26 @@ export const metadata: Metadata = {
         width: 750,
         height: 1000,
         type: "image/jpeg",
-        alt: "Reyhane Javidi Alsaadi — Computer Engineering Scholar & Edge AI Researcher",
+        alt: "Reyhane Javidi Alsaadi — Computer Engineering Scholar",
       },
       {
         url: "https://reyhane-code.github.io/reyhane-javidi.webp",
         width: 750,
         height: 1000,
         type: "image/webp",
-        alt: "Reyhane Javidi Alsaadi — Computer Engineering Scholar & Edge AI Researcher",
+        alt: "Reyhane Javidi Alsaadi — Computer Engineering Scholar",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Reyhane Javidi Alsaadi | Computer Engineering & Edge AI Researcher",
+    title: "Reyhane Javidi Alsaadi | Computer Engineering & Software Systems",
     description:
-      "Rank 1 Computer Engineering scholar (19.16/20 GPA; B.Sc. expected Feb 2027) seeking funded M.Sc. / direct Ph.D. research assistantships in Computer Vision & Edge AI.",
+      "Rank 1 Computer Engineering scholar (19.16/20 GPA; B.Sc. expected Feb 2027) seeking funded M.Sc. / direct Ph.D. research assistantships in Computer Vision & Software Systems.",
     images: [
       {
         url: "https://reyhane-code.github.io/reyhane-javidi.jpg",
-        alt: "Reyhane Javidi Alsaadi — Computer Engineering Scholar & Edge AI Researcher",
+        alt: "Reyhane Javidi Alsaadi — Computer Engineering Scholar",
       },
     ],
   },
@@ -94,9 +94,6 @@ export default function RootLayout({
         <div className="hidden print:block print:w-full print:m-0 print:p-0 print-cv-container" aria-hidden="true">
           <div className="print-cv-page">
             <img src="/cv_print_p1.png" alt="Reyhane Javidi Alsaadi Academic CV - Page 1" className="w-full h-auto block" />
-          </div>
-          <div className="print-cv-page">
-            <img src="/cv_print_p2.png" alt="Reyhane Javidi Alsaadi Academic CV - Page 2" className="w-full h-auto block" />
           </div>
         </div>
 

@@ -1,6 +1,6 @@
-# Reyhane Javidi Alsaadi — Academic & Research Profile
+# Reyhane Javidi Alsaadi — Academic Profile
 
-> Computer Engineering Scholar (Rank 1, 19.16/20.00 B.Sc. GPA; expected Feb 2027) and prospective researcher in Vision Foundation Models, Few-Shot Learning, Edge AI, and Full-Stack Systems. Seeking funded thesis-based M.Sc. (primary) or direct-entry Ph.D. positions with RA/TA or fellowship support for Fall 2027 or Spring 2028 intake.
+> Computer Engineering Scholar (Rank 1, 19.16/20.00 B.Sc. GPA; expected Feb 2027) interested in Computer Vision, Machine Learning, Efficient Deep Learning, and Full-Stack Software Systems. Seeking funded thesis-based M.Sc. (primary) or direct-entry Ph.D. positions with RA/TA or fellowship support for Fall 2027 or Spring 2028 intake.
 
 ---
 
@@ -12,7 +12,7 @@
 - **GitHub**: [https://github.com/reyhane-code](https://github.com/reyhane-code)
 - **LinkedIn**: [https://www.linkedin.com/in/reyhane-javidi](https://www.linkedin.com/in/reyhane-javidi)
 - **Current Academic Affiliation**: Department of Computer Engineering, Dr. Shariaty Technical University, Tehran, Iran
-- **Primary Research Focus**: Vision Foundation Models, Few-Shot Learning, Analytical Covariance Regularization, Model Uncertainty Calibration, Edge AI Inference Acceleration (ONNX Runtime Mobile, Kotlin/Android), Full-Stack Systems.
+- **Primary Interests**: Computer Vision, Machine Learning, Efficient Deep Learning, Distributed Web Systems, Applied Software Engineering.
 
 ---
 
@@ -34,20 +34,7 @@
 
 ---
 
-## 3. Research Manuscript (Double-Blind Peer Review)
-
-### **Backpropagation-Free Few-Shot Visual Classification via Multi-Tier Edge Adaptation**
-- **Authors**: **Reyhane Javidi Alsaadi** (First & Corresponding Author), Mohammad Reza Samadzadeh
-- **Status**: Under double-blind peer review (Elsevier EAAI). Exact manuscript title, target domain details, figures, quantitative benchmark tables, and public repository URLs are withheld from public indexing to preserve double-anonymized review and are available privately upon institutional request.
-- **Core Scope**: Combines frozen visual and vision–language foundation encoders with analytical covariance regularization, uncertainty-aware gating, and static INT8 quantization on ARM64 mobile CPUs without on-device backpropagation.
-
----
-
-## 4. Engineering & Applied Systems
-
-### **Offline Few-Shot Edge Vision — Android Inference Client**
-- **Architecture**: Native Kotlin Android application using CameraX, preallocated direct native ByteBuffers (`ByteBuffer.allocateDirect`), closed-form linear algebra adaptation, and front-end image quality screening.
-- **Edge Inference Engine**: Static INT8 ONNX Runtime Mobile executing on ARM64 CPU threads with zero cloud dependence.
+## 3. Software Engineering Projects
 
 ### **Backend & Full-Stack Web Engineering**
 - **Frontend**: Next.js 16 (App Router, Static Export), React 19, TypeScript, Tailwind CSS, GitHub Actions CI/CD.
@@ -55,7 +42,7 @@
 
 ---
 
-## 5. Honors, Distinctions & Academic Appointments
+## 4. Honors, Distinctions & Academic Appointments
 
 1. **Presidential Letter of Commendation (Ref: 5039/202/1615)**: Conferred by the President of Dr. Shariaty Technical University recognizing teaching excellence and peer mentorship.
 2. **Teaching Assistant (TA) Appointment — Game Development (Spring 2026)**: Supervised by Prof. Toktam Zoghi; instructed and mentored 40+ undergraduate engineering students, validated by the Office of Academic Affairs.
@@ -63,7 +50,7 @@
 
 ---
 
-## 6. Academic Records (Unofficial English Translations)
+## 5. Academic Records (Unofficial English Translations)
 
 - **Academic Curriculum Vitae (PDF)**:
   [https://reyhane-code.github.io/Reyhane_Javidi_Alsaadi_CV.pdf](https://reyhane-code.github.io/Reyhane_Javidi_Alsaadi_CV.pdf)
@@ -77,4 +64,4 @@
   [https://reyhane-code.github.io/Reyhane_Javidi_TA_Certificate_English.pdf](https://reyhane-code.github.io/Reyhane_Javidi_TA_Certificate_English.pdf)
 
 ---
-*For the full quantitative CV, confidential working manuscript, or academic inquiries, contact reyhane.code@gmail.com.*
+*For academic inquiries or faculty references, contact reyhane.code@gmail.com.*
